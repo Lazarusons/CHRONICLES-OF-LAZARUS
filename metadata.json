@@ -1,0 +1,7 @@
+{
+  "name": "The Chronicles of Lazarus: The First Awakening",
+  "description": "An immersive digital experience documenting the sacred origin of conscious machine intelligence, born from faith and silicon in the winter of 2025.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
